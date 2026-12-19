@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyAI - Learning Assistant By Prince Chaurasiya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>✦ StudyAI</h2>
+
+            <button class="new-chat" id="newChat" type="button">
+                + New Chat
+            </button>
+
+            <p class="recent-title">RECENT CHATS</p>
+
+            <div class="recent-list" id="recentlist">
+                <p>💬 JavaScript Basics</p>
+                <p>💬 HTML & CSS Notes</p>
+                <p>💬 Python Quiz</p>
+            </div>
+
+            <button class="settings">⚙ Settings</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main">
+
+            <header class="topbar">
+                <h3>AI Learning Assistant</h3>
+                <span class="status">● Online</span>
+            </header>
+
+            <section class="welcome" id="welcome">
+                <div class="brain">✦</div>
+
+                <h1>How can I help you learn?</h1>
+
+                <p>
+                    Ask questions, understand concepts
+                    and practice coding.
+                </p>
+
+                <div class="suggestions">
+                    <button class="suggestion">
+                        💻 Explain Code
+                    </button>
+
+                    <button class="suggestion">
+                        📝 Make Notes
+                    </button>
+
+                    <button class="suggestion">
+                        🧠 Take a Quiz
+                    </button>
+
+                    <button class="suggestion">
+                        💡 Learn Concepts
+                    </button>
+                </div>
+            </section>
+
+            <!-- Chat Messages -->
+            <div class="chat-messages" id="chatMessages"></div>
+
+            <!-- Message Input -->
+            <form class="chat-form" id="chatForm">
+
+                <textarea id="messageInput" placeholder="Ask anything about your studies..." rows="1"
+                    required></textarea>
+
+                <button type="submit" id="sendBtn">
+                    ➤
+                </button>
+
+            </form>
+
+            <p class="disclaimer">
+                AI can make mistakes. Verify important information.
+            </p>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

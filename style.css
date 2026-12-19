@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #5b5bad;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 250px;
+    background: #171923;
+    color: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.new-chat {
+    padding: 13px;
+    background: #6759e8;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.recent-title {
+    color: #88899b;
+    font-size: 11px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+}
+
+.recent-list p {
+    padding: 12px 5px;
+    color: #c6c7d2;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.settings {
+    margin-top: auto;
+    padding: 12px;
+    color: white;
+    background: transparent;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* Main */
+
+.main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 7%;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h3 {
+    color: #25253b;
+}
+
+.status {
+    color: #219c72;
+    font-size: 13px;
+}
+
+/* Welcome */
+
+.welcome {
+    text-align: center;
+    margin: auto 0 30px;
+}
+
+.brain {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    background: #e8e5ff;
+    color: #6759e8;
+    display: grid;
+    place-items: center;
+    border-radius: 20px;
+    font-size: 35px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    color: #25253b;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #88889b;
+    font-size: 14px;
+}
+
+.suggestions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 480px;
+    margin: 30px auto 0;
+}
+
+.suggestion {
+    background: white;
+    border: 1px solid #e6e6ee;
+    border-radius: 10px;
+    padding: 17px;
+    cursor: pointer;
+    text-align: left;
+    color: #35354a;
+    transition: 0.2s;
+}
+
+.suggestion:hover {
+    border-color: #6759e8;
+    transform: translateY(-2px);
+}
+
+/* Messages */
+
+.chat-messages {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.message {
+    padding: 14px 17px;
+    border-radius: 13px;
+    max-width: 85%;
+    line-height: 1.6;
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user-message {
+    background: #e9e6ff;
+    color: #302b59;
+    align-self: flex-end;
+}
+
+.ai-message {
+    background: white;
+    color: #343447;
+    align-self: flex-start;
+    border: 1px solid #ececf2;
+}
+
+/* Input */
+
+.chat-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid #e4e4ec;
+    border-radius: 14px;
+    padding: 12px;
+    max-width: 750px;
+    width: 100%;
+    margin: 25px auto 0;
+}
+
+.chat-form textarea {
+    flex: 1;
+    min-width: 0;
+    resize: none;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 8px;
+}
+
+.chat-form button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    background: #6759e8;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.disclaimer {
+    text-align: center;
+    color: #9999a8;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        padding: 20px 15px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .suggestions {
+        gap: 8px;
+    }
+
+    .suggestion {
+        padding: 13px 8px;
+        font-size: 12px;
+    }
+}
+
+.recent-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.recent-open {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: left;
+    padding: 10px 5px;
+    background: transparent;
+    border: none;
+    color: #c6c7d2;
+    cursor: pointer;
+}
+
+.recent-delete {
+    background: transparent;
+    border: none;
+    color: #ff8585;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.chat-messages {
+    overflow-y: auto;
+    max-height: 55vh;
+}
